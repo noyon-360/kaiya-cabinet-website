@@ -29,11 +29,15 @@ from `app/sitemap.ts`, `app/robots.ts`, `app/manifest.ts`, `app/icon.svg` and `a
 - **Styles**: `app/globals.css` (brand colours are at the top).
 - **3D hero**: `lib/hero3d.ts`.
 
+## Port
+
+The site always runs on **port 3001** (set in the `dev` and `start` scripts in `package.json`).
+
 ## Develop
 
 ```sh
 npm install
-npm run dev        # http://localhost:3000
+npm run dev        # http://localhost:3001
 ```
 
 ## Deploy on your VPS (Node + PM2 + nginx)
@@ -43,7 +47,7 @@ npm run dev        # http://localhost:3000
 npm ci
 npm run build
 npm install -g pm2
-pm2 start npm --name snapndesign -- start -- -p 3000
+pm2 start npm --name snapndesign -- start      # runs on port 3001
 pm2 save && pm2 startup     # restart automatically after reboot
 ```
 
@@ -56,7 +60,7 @@ server {
     server_name yourdomain.com www.yourdomain.com;
 
     location / {
-        proxy_pass http://127.0.0.1:3000;
+        proxy_pass http://127.0.0.1:3001;
         proxy_http_version 1.1;
         proxy_set_header Host $host;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
