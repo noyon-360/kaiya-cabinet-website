@@ -32,9 +32,9 @@ export const SITE = {
   // Leave empty ("") to show "Coming soon" on every download button.
   // Paste the real link when the app is live, e.g.
   // "https://apps.apple.com/app/snapndesign/id1234567890"
-  appStoreUrl: "",
+  appStoreUrl: "https://apps.apple.com/app/snap-n-design/id6838394358",
   // Numeric App Store ID. When set, iOS Safari shows the Smart App Banner.
-  appStoreId: "",
+  appStoreId: "6838394358",
 
   /* ---- Legal dates and law ---- */
   policyEffectiveDate: "2 December 2026",
