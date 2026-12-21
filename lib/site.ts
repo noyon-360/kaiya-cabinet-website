@@ -48,6 +48,12 @@ export const SITE = {
   // the Privacy Policy section "This website" to name that provider.
   contactFormAction: "",
 
+  /* ---- Company registration (app/register) ---- */
+  // Backend API base URL, ending in /api/v1
+  apiUrl: process.env.NEXT_PUBLIC_API_URL || "http://localhost:5001/api/v1",
+  // Admin dashboard where company admins sign in and add their staff
+  dashboardUrl: process.env.NEXT_PUBLIC_DASHBOARD_URL || "http://localhost:3000",
+
   copyrightYear: "2026",
 };
 

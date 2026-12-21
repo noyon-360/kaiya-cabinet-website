@@ -6,6 +6,7 @@ const PAGES: [string, number][] = [
   ["/features", 0.8],
   ["/how-it-works", 0.8],
   ["/support", 0.7],
+  ["/register", 0.6],
   ["/privacy", 0.6],
   ["/delete-account", 0.5],
   ["/terms", 0.5],
